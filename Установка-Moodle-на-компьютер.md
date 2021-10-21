@@ -3,5 +3,7 @@
 [Полезная статья](https://www.ispring.ru/elearning-insights/moodle/install)
 
 
+[Видео про создание курса в Moodle](https://www.youtube.com/watch?v=wKDQvjxFCBw&t=341s)
+
 Не забудьте, что необходимо дополнительно поставить дополнительное (бесплатное) ПО
 
